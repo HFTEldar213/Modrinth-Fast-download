@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modrinth: Fast download</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 350px;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #1a1a1a;
+      color: #e8e8e8;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #333;
+    }
+
+    .logo {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 10px;
+      background: #17a856;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    h1 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: #fff;
+    }
+
+    .version {
+      font-size: 12px;
+      color: #888;
+    }
+
+    .info {
+      background: #252525;
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .info-title {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #17a856;
+    }
+
+    .info-text {
+      font-size: 12px;
+      line-height: 1.6;
+      color: #bbb;
+    }
+
+    .instructions {
+      background: #252525;
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .instructions h3 {
+      font-size: 13px;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .instructions ol {
+      margin-left: 18px;
+      font-size: 12px;
+      line-height: 1.6;
+      color: #bbb;
+    }
+
+    .instructions li {
+      margin-bottom: 6px;
+    }
+
+    .instructions strong {
+      color: #17a856;
+    }
+
+    .info strong {
+      color: #17a856;
+    }
+
+    .footer {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 11px;
+      color: #666;
+    }
+
+    .footer a {
+      color: #17a856;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer a:hover {
+      color: #19b961;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">📦</div>
+    <h1>Modrinth: Fast download</h1>
+    <div class="version">v1.0.0</div>
+  </div>
+
+  <div class="info">
+    <div class="info-title">Что делает расширение?</div>
+    <div class="info-text">
+      Добавляет кнопку быстрой загрузки модов прямо в результаты поиска на Modrinth, 
+      без необходимости открывать страницу каждого мода.
+    </div>
+  </div>
+
+  <div class="instructions">
+    <h3>Как использовать:</h3>
+    <ol>
+      <li>Откройте страницу поиска модов на Modrinth</li>
+      <li>Выберите <strong>одну версию</strong> игры и <strong>один загрузчик</strong></li>
+      <li>В карточках модов появится кнопка "Быстрая загрузка"</li>
+      <li>Нажмите на кнопку для скачивания</li>
+    </ol>
+  </div>
+
+  <div class="info">
+    <div class="info-title">Важно знать:</div>
+    <div class="info-text">
+      Работает только при выборе <strong>1 версии</strong> и <strong>1 загрузчика</strong>.
+      <br><br>
+      Поддерживаются загрузчики: Fabric, Forge, NeoForge, Quilt, ModLoader, Rift, LiteLoader.
+      <br><br>
+      Не на всех модах версия может быть доступна для выбранной комбинации. 
+      В этом случае кнопка покажет "⚠️ Не поддерживается".
+    </div>
+  </div>
+
+  <div class="footer">
+    Автор: <a href="https://www.youtube.com/@PepsisOfficial" target="_blank">Pepsis_official</a>
+  </div>
+</body>
+</html>

@@ -27,13 +27,6 @@
 - 🔄 **Поддержка всех загрузчиков** — Fabric, Forge, NeoForge, Quilt и другие
 - ⚠️ **Информативность** — показывает когда мод не поддерживает выбранную комбинацию
 
-## 📸 Скриншоты
-
-<div align="center">
-  <img src="https://via.placeholder.com/800x450/1a1a1a/1bd96a?text=Screenshot+1" alt="Screenshot 1" width="49%">
-  <img src="https://via.placeholder.com/800x450/1a1a1a/1bd96a?text=Screenshot+2" alt="Screenshot 2" width="49%">
-</div>
-
 ## 🚀 Установка
 
 ### Из магазина расширений (рекомендуется)
